@@ -1,0 +1,12 @@
+{
+  "versionCode": 39,
+  "versionName": "1.0.37.1",
+  "apkUrl": "https://koltube.co.il/app/KolTube-1.0.37.1.apk",
+  "size": 7117032,
+  "sha256": "eeaff168ca7ee6e2c09c8d3049fc5cd271a640790018f01b26888dd58ea36094",
+  "minVersionCode": 39,
+  "notes": "תיקון יציבות: האפליקציה כבר לא נסגרת בפתיחה ובניגון ברקע.",
+  "publishedAt": "2026-12-15T00:46:18.837Z",
+  "commit": "cde2b88",
+  "siteDownload": false
+}
